@@ -1,0 +1,17 @@
+Stanley Nathanael Wijaya, NW25-1
+
+Speech Recognition - Lab
+
+COURSE OUTLINE - SESI 10
+Speech Recognition using CNN
+======================================================
+
+[] Introduction to CNN (Convolutional Neural Network)
+[] Create Speech Recognition Model using CNN
+
+Notes:
+1. Ajarkan konsep CNN.
+2. Ajarkan cara membuat model speech to text (speech recognition) menggunakan arsitektur CNN.
+
+Sekarang tolong bantu saya untuk mempersiapkan materi Speech Recognition sesuai dengan course outline pada course-outline/CO - Sesi 10.txt tersebut. Nah tolong buatkan full code untuk sesi 10 ini yang mudah untuk diikuti, singkat, jelas, gampang dimengerti, dan tepat serta pastikan bisa dijalankan dengan benar. Lalu buatkan juga dokumentasi.md yang berisi penjelasan mengenai code dan materi dari sesi 10 tersebut. Buatkan code filenya dan jelaskan pada code/
+
